@@ -96,9 +96,9 @@ A backend-focused payment simulation platform designed around reliable financial
 
 ### PulseOps — API Monitoring Platform
 
-An upcoming full-stack infrastructure monitoring project.
+] full-stack infrastructure monitoring project.
 
-Planned features:
+]features:
 
 - Automated API health checks
 - Uptime and latency analytics
@@ -107,7 +107,9 @@ Planned features:
 - Real-time dashboard updates
 - Public status pages
 
-**Planned Stack:** React.js, Node.js, Express.js, PostgreSQL, Redis, BullMQ, Socket.IO
+**] Stack:** React.js, Node.js, Express.js, PostgreSQL, Redis, BullMQ, Socket.IO
+
+[View Repository](https://github.com/AyushRawat2217/PulseOps)
 
 ### Sahyog Bharat — Government Scheme Discovery
 
